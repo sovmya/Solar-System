@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar System</title>
+  <style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: radial-gradient(circle at center, #000010, #000000);
+        overflow: hidden;
+        font-family: sans-serif;
+    }
+
+    .sun {
+        width: 100px;
+        height: 100px;
+        background: radial-gradient(circle, #ffecb3, #ff9800, #e65100);
+        border-radius: 50%;
+        box-shadow: 0 0 50px 20px rgba(255, 180, 50, 0.8);
+        position: relative;
+    }
+
+    .orbit {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        border: 1px dashed rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        animation: spin linear infinite;
+    }
+
+    .planet {
+        width: 20px;
+        height: 20px;
+        background: radial-gradient(circle, #4fc3f7, #0288d1);
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        left: 100%;
+        transform: translate(-50%, -50%);
+    }
+
+    .orbit1 {
+        width: 150px;
+        height: 150px;
+        animation-duration: 6s;
+    }
+
+    .orbit2 {
+        width: 250px;
+        height: 250px;
+        animation-duration: 12s;
+    }
+
+    .orbit3 {
+        width: 350px;
+        height: 350px;
+        animation-duration: 20s;
+    }
+
+    @keyframes spin {
+        from { transform: translate(-50%, -50%) rotate(0deg); }
+        to { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="sun">
+    <div class="orbit orbit1">
+      <div class="planet"></div>
+    </div>
+    <div class="orbit orbit2">
+      <div class="planet" style="background: radial-gradient(circle, #a5d6a7, #2e7d32);"></div>
+    </div>
+    <div class="orbit orbit3">
+      <div class="planet" style="background: radial-gradient(circle, #e1bee7, #6a1b9a);"></div>
+    </div>
+  </div>
+</body>
+</html>
